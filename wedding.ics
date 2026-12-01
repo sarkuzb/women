@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//RU
+BEGIN:VEVENT
+UID:wedding-20261210-ortikaliy-feruza@invitation
+DTSTAMP:20261201T030000Z
+DTSTART:20261210T130000Z
+SUMMARY:Свадьба Ортикалия и Ферузы
+LOCATION:Банкетный зал «Мужиза»
+END:VEVENT
+END:VCALENDAR
